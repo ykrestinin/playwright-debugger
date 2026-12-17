@@ -2,8 +2,9 @@ id = "playwright-debugger"
 name = "Playwright Debugger"
 version = "0.1.0"
 schema_version = 1
+snippets = ["./snippets/typescript.json", "./snippets/tsx.json", "./snippets/javascript.json"]
 authors = ["Yury Krestinin"]
-description = "Debug Playwright tests in Zed: adds a Debug action to Playwright test tasks."
+description = "Debug Playwright tests in Zed with breakpoints, plus Playwright snippets for TypeScript and JavaScript."
 repository = "https://github.com/ykrestinin/playwright-debugger"
 
 [debug_locators.playwright]

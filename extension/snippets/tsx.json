@@ -1,0 +1,202 @@
+{
+  "Playwright: import": {
+    "prefix": "pwimport",
+    "body": [
+      "import { test, expect } from '@playwright/test';"
+    ],
+    "description": "Import test and expect from @playwright/test"
+  },
+  "Playwright: test": {
+    "prefix": "pwt",
+    "body": [
+      "test('${1:does something}', async ({ page }) => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "A test with the page fixture"
+  },
+  "Playwright: test with request": {
+    "prefix": "pwtapi",
+    "body": [
+      "test('${1:API returns data}', async ({ request }) => {",
+      "\tconst response = await request.get('${2:/api/items}');",
+      "\texpect(response.ok()).toBeTruthy();",
+      "\t$0",
+      "});"
+    ],
+    "description": "An API test with the request fixture"
+  },
+  "Playwright: describe": {
+    "prefix": "pwd",
+    "body": [
+      "test.describe('${1:group}', () => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "A group of tests"
+  },
+  "Playwright: beforeEach": {
+    "prefix": "pwbe",
+    "body": [
+      "test.beforeEach(async ({ page }) => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "Runs before each test"
+  },
+  "Playwright: afterEach": {
+    "prefix": "pwae",
+    "body": [
+      "test.afterEach(async ({ page }) => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "Runs after each test"
+  },
+  "Playwright: beforeAll": {
+    "prefix": "pwba",
+    "body": [
+      "test.beforeAll(async () => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "Runs once before all tests"
+  },
+  "Playwright: afterAll": {
+    "prefix": "pwaa",
+    "body": [
+      "test.afterAll(async () => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "Runs once after all tests"
+  },
+  "Playwright: step": {
+    "prefix": "pwstep",
+    "body": [
+      "await test.step('${1:step}', async () => {",
+      "\t$0",
+      "});"
+    ],
+    "description": "A named step, shown in reports and traces"
+  },
+  "Playwright: use": {
+    "prefix": "pwuse",
+    "body": [
+      "test.use({ $1 });"
+    ],
+    "description": "Override options for this file or group"
+  },
+  "Playwright: goto": {
+    "prefix": "pwgoto",
+    "body": [
+      "await page.goto('${1:/}');"
+    ],
+    "description": "Navigate to a URL"
+  },
+  "Playwright: getByRole": {
+    "prefix": "pwrole",
+    "body": [
+      "page.getByRole('${1:button}', { name: '${2:name}' })"
+    ],
+    "description": "Locate by ARIA role and accessible name"
+  },
+  "Playwright: getByText": {
+    "prefix": "pwtext",
+    "body": [
+      "page.getByText('${1:text}')"
+    ],
+    "description": "Locate by text"
+  },
+  "Playwright: getByLabel": {
+    "prefix": "pwlabel",
+    "body": [
+      "page.getByLabel('${1:label}')"
+    ],
+    "description": "Locate a form control by its label"
+  },
+  "Playwright: getByPlaceholder": {
+    "prefix": "pwplaceholder",
+    "body": [
+      "page.getByPlaceholder('${1:placeholder}')"
+    ],
+    "description": "Locate an input by placeholder"
+  },
+  "Playwright: getByTestId": {
+    "prefix": "pwtestid",
+    "body": [
+      "page.getByTestId('${1:id}')"
+    ],
+    "description": "Locate by data-testid"
+  },
+  "Playwright: click": {
+    "prefix": "pwclick",
+    "body": [
+      "await ${1:locator}.click();"
+    ],
+    "description": "Click an element"
+  },
+  "Playwright: fill": {
+    "prefix": "pwfill",
+    "body": [
+      "await ${1:locator}.fill('${2:value}');"
+    ],
+    "description": "Fill an input"
+  },
+  "Playwright: expect visible": {
+    "prefix": "pwvisible",
+    "body": [
+      "await expect(${1:locator}).toBeVisible();"
+    ],
+    "description": "Assert an element is visible"
+  },
+  "Playwright: expect text": {
+    "prefix": "pwhavetext",
+    "body": [
+      "await expect(${1:locator}).toHaveText('${2:text}');"
+    ],
+    "description": "Assert an element's text"
+  },
+  "Playwright: expect value": {
+    "prefix": "pwhavevalue",
+    "body": [
+      "await expect(${1:locator}).toHaveValue('${2:value}');"
+    ],
+    "description": "Assert an input's value"
+  },
+  "Playwright: expect count": {
+    "prefix": "pwcount",
+    "body": [
+      "await expect(${1:locator}).toHaveCount(${2:1});"
+    ],
+    "description": "Assert the number of matching elements"
+  },
+  "Playwright: expect URL": {
+    "prefix": "pwurl",
+    "body": [
+      "await expect(page).toHaveURL(${1:/path/});"
+    ],
+    "description": "Assert the page URL"
+  },
+  "Playwright: expect title": {
+    "prefix": "pwtitle",
+    "body": [
+      "await expect(page).toHaveTitle(${1:/title/});"
+    ],
+    "description": "Assert the page title"
+  },
+  "Playwright: expect screenshot": {
+    "prefix": "pwscreenshot",
+    "body": [
+      "await expect(page).toHaveScreenshot('${1:name}.png');"
+    ],
+    "description": "Visual comparison with a stored screenshot"
+  },
+  "Playwright: pause": {
+    "prefix": "pwpause",
+    "body": [
+      "await page.pause();"
+    ],
+    "description": "Pause and open Playwright Inspector"
+  }
+}

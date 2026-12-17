@@ -5,7 +5,7 @@ Zed tasks and a debugger extension that together bring the core features of the 
 | What | Where |
 |---|---|
 | ▶ buttons next to tests, run modes, UI mode, codegen, reports | tasks: [`.zed/tasks.json`](.zed/tasks.json) |
-| Debugging with breakpoints | the **Playwright Debugger** extension: [`extension/`](extension/) |
+| Debugging with breakpoints, Playwright snippets (`pwt`, `pwd`, `pwrole`, …) | the **Playwright Debugger** extension: [`extension/`](extension/) |
 | Running tests from the editor with results on the failing lines, trace viewer, browser picker | the community extension [Playwright Runner](https://github.com/radekBednarik/playwright-zed) (optional) |
 | Playwright MCP for Zed's AI agent | a few lines in `settings.json`, see below |
 
@@ -92,6 +92,10 @@ Install it from Zed's extension page (`zed: extensions`, search for "Playwright 
 2. In Zed, run `zed: install dev extension` and select the `extension/` folder.
 
 To debug: set a breakpoint (click left of the line number), put the cursor on the test line, press `cmd-.` and pick the debug entry. You can also start it from the debug panel with "New Session". For a debug run the extension adds `--workers=1 --timeout=0`. It leaves UI mode and Inspector (`--debug`) tasks alone.
+
+### Snippets
+
+The extension also adds Playwright snippets for TypeScript, TSX and JavaScript: `pwt` (test), `pwd` (describe), `pwbe` (beforeEach), `pwstep`, `pwrole` (getByRole), `pwvisible` (toBeVisible) and more. The full list is in [`extension/README.md`](extension/README.md#snippets).
 
 ### Together with Playwright Runner
 
