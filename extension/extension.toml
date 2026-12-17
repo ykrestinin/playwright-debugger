@@ -1,0 +1,10 @@
+id = "playwright-debugger"
+name = "Playwright Debugger"
+version = "0.1.0"
+schema_version = 1
+authors = ["Yury Krestinin"]
+description = "Debug Playwright tests in Zed: adds a Debug action to Playwright test tasks."
+repository = "https://github.com/ykrestinin/playwright-debugger"
+
+[debug_locators.playwright]
+

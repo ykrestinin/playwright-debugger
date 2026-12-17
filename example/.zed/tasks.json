@@ -1,0 +1,183 @@
+[
+  {
+    "label": "PW: run test at line $ZED_ROW",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "$ZED_RELATIVE_FILE:$ZED_ROW"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": [
+      "js-test"
+    ],
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: run test at line $ZED_ROW (headed)",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "$ZED_RELATIVE_FILE:$ZED_ROW",
+      "--headed"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": [
+      "js-test"
+    ],
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: debug test at line $ZED_ROW (Inspector)",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "$ZED_RELATIVE_FILE:$ZED_ROW",
+      "--debug"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": [
+      "js-test"
+    ],
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: run test at line $ZED_ROW (with trace)",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "$ZED_RELATIVE_FILE:$ZED_ROW",
+      "--trace",
+      "on"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": [
+      "js-test"
+    ],
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: run current file",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "$ZED_RELATIVE_FILE"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: run tests matching selection",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "--grep",
+      "$ZED_SELECTED_TEXT"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: run all tests",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: rerun last failed",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "--last-failed"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: update snapshots in current file",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "$ZED_RELATIVE_FILE",
+      "--update-snapshots"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "PW: open UI mode",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "test",
+      "--ui"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "reveal": "no_focus"
+  },
+  {
+    "label": "PW: record new test (codegen)",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "codegen"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "reveal": "no_focus"
+  },
+  {
+    "label": "PW: show HTML report",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "show-report"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "reveal": "no_focus"
+  },
+  {
+    "label": "PW: open trace viewer",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "show-trace"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "reveal": "no_focus"
+  },
+  {
+    "label": "PW: install browsers",
+    "command": "npx",
+    "args": [
+      "playwright",
+      "install"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always"
+  }
+]
